@@ -1,0 +1,13 @@
+{
+  "name": "playwright-testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  },
+  "scripts": {
+    "generate-auth": "node scripts/generateAuth.js"
+  }
+}
